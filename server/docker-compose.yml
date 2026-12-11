@@ -1,0 +1,19 @@
+# Icon Gallery server. Settings go in server/.env (copy .env.example).
+name: icon-gallery
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    image: icon-gallery-api
+    restart: unless-stopped
+    # Listens on ICON_GALLERY_BIND:ICON_GALLERY_PORT (0.0.0.0:8870 by default). Keep it on a private network
+    # such as Tailscale or WireGuard: firewall the port from the internet and the LAN.
+    network_mode: host
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - data:/data            # database, originals, previews
+volumes:
+  data:
