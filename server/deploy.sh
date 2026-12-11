@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 HOST="${1:-${ICON_GALLERY_HOST:-pc}}"
 DIR="${ICON_GALLERY_DIR:-Desktop/icon-gallery}"
 rsync -az --delete --exclude .git --exclude .venv --exclude __pycache__ --exclude '*.egg-info' --exclude .pytest_cache \
-  --exclude server/.env --exclude brand --exclude docs --exclude android ./ "$HOST:$DIR/"
+  --exclude server/.env --exclude brand --exclude docs --exclude /site --exclude android ./ "$HOST:$DIR/"
 ssh "$HOST" bash -s -- "$DIR" "${ICON_GALLERY_PORT:-8870}" <<'REMOTE'
 set -euo pipefail
 cd ~/"$1/server"; PORT="$2"

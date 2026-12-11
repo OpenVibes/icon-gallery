@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Icon Gallery: hang what you love</title>
+<meta name="description" content="A private gallery for the app icons, wallpapers, images and frames you like. One small server you run, a web app and an Android app. Open source.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#5E1A10">
+<meta property="og:title" content="Icon Gallery: hang what you love">
+<meta property="og:description" content="A private gallery for app icons, wallpapers, images and frames, on your own server.">
+<meta property="og:image" content="https://openvibes.github.io/icon-gallery/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://openvibes.github.io/icon-gallery/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="logo" href="#main"><img src="assets/icon.svg" alt="" width="30" height="30">Icon Gallery</a>
+  <nav aria-label="Sections">
+    <a href="#features">Features</a><a href="#colour">Colours</a><a href="#screens">Screens</a><a href="#how">How it works</a><a href="#install">Install</a>
+  </nav>
+  <a class="gh" href="https://github.com/OpenVibes/icon-gallery"><svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.23 1.87.87 2.33.67.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.88.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>GitHub</a>
+</header>
+
+<main id="main">
+
+<!-- The wall ------------------------------------------------------------->
+<section class="room hero" id="wall" aria-label="Icon Gallery">
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="rail" aria-hidden="true"></div>
+
+  <div class="intro">
+    <p class="pill"><i></i>Open source · self-hosted · v0.1.0</p>
+    <h1>Hang what<br>you <span class="swap" id="swap">love</span>.</h1>
+    <p class="lede">A private gallery for the app icons, wallpapers, images and frames that keep getting lost in Downloads. You run one small server, and the wall follows you to every device.</p>
+    <div class="ctas">
+      <a class="btn primary" href="#install">Run it in five minutes</a>
+      <a class="btn" href="https://github.com/OpenVibes/icon-gallery">See the code</a>
+      <a class="btn ghost" href="#screens" data-tab="android">On Android →</a>
+    </div>
+  </div>
+
+  <div class="hang" id="hang">
+    <!-- the app itself, framed -->
+    <div class="hung big" style="--x:13%;--y:0px;--w:74%;--cord:96px" data-wall="#5E1A10">
+      <svg class="cord" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M12 20 50 1 88 20"/></svg><i class="nail"></i>
+      <div class="frame window" role="img" aria-label="Animated example: files with names like final-3.png drop into the gallery, which sorts each one into icons, wallpapers, images or frames">
+        <div class="w-bar"><img src="assets/icon.svg" alt="" width="20" height="20"><b>Icon Gallery</b>
+          <span class="w-nav"><em data-k="all">Everything <s>8</s></em><em data-k="icon">Icons <s>3</s></em><em data-k="wallpaper">Wallpapers <s>3</s></em><em data-k="image">Images <s>1</s></em><em data-k="frame">Frames <s>1</s></em></span></div>
+        <div class="w-wall" id="tiles"></div>
+      </div>
+    </div>
+    <button class="hung" type="button" style="--x:-2%;--y:318px;--w:24%;--r:2/3" data-wall="#12352C" aria-label="Paint the wall green"><svg class="cord" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M12 20 50 1 88 20"/></svg><i class="nail"></i><span class="frame"><img src="assets/pics/print-no-7.webp" alt="" width="480" height="480"></span></button>
+    <button class="hung icon" type="button" style="--x:26%;--y:404px;--w:17%;--r:1" data-wall="#152A4D" aria-label="Paint the wall blue"><svg class="cord" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M12 20 50 1 88 20"/></svg><i class="nail"></i><span class="frame"><img src="assets/pics/crescent.webp" alt="" width="256" height="256"></span></button>
+    <button class="hung" type="button" style="--x:47%;--y:388px;--w:32%;--r:16/10" data-wall="#46203F" aria-label="Paint the wall plum"><svg class="cord" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M12 20 50 1 88 20"/></svg><i class="nail"></i><span class="frame"><img src="assets/pics/mango-sky.webp" alt="" width="720" height="405"></span></button>
+    <button class="hung icon" type="button" style="--x:83%;--y:352px;--w:17%;--r:1" data-wall="#5E1A10" aria-label="Paint the wall red again"><svg class="cord" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M12 20 50 1 88 20"/></svg><i class="nail"></i><span class="frame"><img src="assets/pics/rings.webp" alt="" width="256" height="256"></span></button>
+    <div class="file" id="file" aria-hidden="true"></div>
+    <p class="hint">Click a picture to repaint the wall.</p>
+  </div>
+</section>
+
+<section class="marquee" aria-label="Pictures it takes">
+  <div class="track">
+    <p><span>PNG</span><span>JPEG</span><span>WebP</span><span>AVIF</span><span>HEIC</span><span>GIF</span><span>SVG</span><span>ICO</span><span>ICNS</span><span>BMP</span><span>TIFF</span></p>
+    <p aria-hidden="true"><span>PNG</span><span>JPEG</span><span>WebP</span><span>AVIF</span><span>HEIC</span><span>GIF</span><span>SVG</span><span>ICO</span><span>ICNS</span><span>BMP</span><span>TIFF</span></p>
+    <p aria-hidden="true"><span>PNG</span><span>JPEG</span><span>WebP</span><span>AVIF</span><span>HEIC</span><span>GIF</span><span>SVG</span><span>ICO</span><span>ICNS</span><span>BMP</span><span>TIFF</span></p>
+  </div>
+</section>
+
+<section class="stats" aria-label="At a glance">
+  <div><b data-count="11">11</b><p>picture formats, from HEIC photos to Mac icon files</p></div>
+  <div><b data-count="4">4</b><p>kinds it sorts them into, without being asked</p></div>
+  <div><b data-count="30">30</b><p>days in the trash before a deleted picture is gone</p></div>
+  <div><b data-count="0" data-from="9">0</b><p>pictures sent to anyone else's cloud</p></div>
+</section>
+
+<!-- Features ------------------------------------------------------------->
+<section class="room green" id="features" aria-label="Features">
+  <div class="in">
+    <p class="kicker">What you get</p>
+    <h2>Downloads is where good pictures go to be forgotten.</h2>
+    <p class="lede">Drop them here instead: drag in a whole folder, paste one, or share it from your phone.</p>
+    <div class="salon">
+      <article class="exhibit"><div class="pic sort"><img src="assets/pics/ripple.webp" alt="" width="256" height="256" loading="lazy"><img src="assets/pics/mango-sky.webp" alt="" width="720" height="405" loading="lazy"><img src="assets/pics/gold-frame.webp" alt="" width="420" height="315" loading="lazy"><img src="assets/pics/print-no-1.webp" alt="" width="480" height="320" loading="lazy"></div>
+        <div class="label"><h3>It sorts itself</h3><p>Icons with icons, wallpapers with wallpapers, frames with frames. If it guesses wrong, move one and that's that.</p></div></article>
+      <article class="exhibit"><div class="pic place"><img src="assets/shots/phone-home.webp" alt="" width="640" height="1428" loading="lazy"></div>
+        <div class="label"><h3>See it where it belongs</h3><p>An icon on a home screen, a wallpaper behind the clock, a photo inside the frame. Before you commit to it.</p></div></article>
+      <article class="exhibit"><div class="pic sizes"><img src="assets/pics/summit.webp" alt="" width="256" height="256" loading="lazy"><img src="assets/pics/summit.webp" alt="" width="256" height="256" loading="lazy"><img src="assets/pics/summit.webp" alt="" width="256" height="256" loading="lazy"><img src="assets/pics/summit.webp" alt="" width="256" height="256" loading="lazy"></div>
+        <div class="label"><h3>Icons come out ready to ship</h3><p>One picture in, a complete icon set out: iOS, Android, Mac or the web, at every size they ask for.</p></div></article>
+      <article class="exhibit"><div class="pic rooms"><span style="background-image:url(assets/pics/dusk.webp)"></span><span style="background-image:url(assets/pics/mango-tall.webp)"></span><span style="background-image:url(assets/pics/ember-tall.webp)"></span><span style="background-image:url(assets/pics/pale-coast.webp)"></span></div>
+        <div class="label"><h3>Rooms for every mood</h3><p>Collections, tags, notes and favourites. Take a whole collection home as one zip.</p></div></article>
+      <article class="exhibit"><div class="pic agent"><p><b>You</b>hang this icon in “app ideas”</p><p><b>Claude</b>Done. It's next to <img src="assets/pics/tally.webp" alt="" width="20" height="20" loading="lazy"> Tally.</p></div>
+        <div class="label"><h3>Your agents can visit too</h3><p>An MCP server lets Claude and others look around, add pictures and tidy up. Everything they touch is logged.</p></div></article>
+      <article class="exhibit"><div class="pic crooked"><img src="assets/pics/moon.webp" alt="" width="256" height="256" loading="lazy"></div>
+        <div class="label"><h3>Nothing falls off the wall</h3><p>Deleted a picture? It waits in the trash for 30 days, hanging by one nail.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Colour --------------------------------------------------------------->
+<section class="room ink" id="colour" aria-label="Find it by colour">
+  <div class="in">
+    <p class="kicker">Find it again</p>
+    <h2>You forgot its name, but you remember it was orange.</h2>
+    <p class="lede">The gallery notices the colours in every picture. Pick one.</p>
+    <div class="swatches" id="swatches" role="group" aria-label="Filter the pictures by colour"></div>
+    <div class="finds" id="finds"></div>
+    <p class="caption" id="found" aria-live="polite">18 pictures</p>
+  </div>
+</section>
+
+<!-- Screens -------------------------------------------------------------->
+<section class="room plum" id="screens" aria-label="Screens">
+  <div class="in">
+    <p class="kicker">Screens</p>
+    <h2>The good light is included.</h2>
+    <div class="tabs" role="tablist" aria-label="Screens">
+      <button role="tab" id="t-wall" aria-controls="shot" aria-selected="true" data-shot="wall" data-alt="The wall: landscapes, app icons and empty frames hung edge to edge on a dark page">The wall</button>
+      <button role="tab" id="t-on-a-phone" aria-controls="shot" aria-selected="false" tabindex="-1" data-shot="on-a-phone" data-alt="An app icon previewed on a phone's home screen, with its colours and details beside it">Icons</button>
+      <button role="tab" id="t-every-size" aria-controls="shot" aria-selected="false" tabindex="-1" data-shot="every-size" data-alt="One app icon at seven sizes, on black and on white">Every size</button>
+      <button role="tab" id="t-wallpaper" aria-controls="shot" aria-selected="false" tabindex="-1" data-shot="wallpaper" data-alt="A wallpaper previewed on a phone's lock screen, behind the clock">Wallpapers</button>
+      <button role="tab" id="t-frame" aria-controls="shot" aria-selected="false" tabindex="-1" data-shot="frame" data-alt="A picture frame with a sunset picture placed inside it">Frames</button>
+      <button role="tab" id="t-android" aria-controls="shot" aria-selected="false" tabindex="-1" data-shot="android">Android</button>
+    </div>
+    <div class="gilt" id="shot" role="tabpanel" aria-labelledby="t-wall">
+      <img id="shot-img" src="assets/shots/wall.webp" width="1800" height="1125" loading="lazy" alt="The wall: landscapes, app icons and empty frames hung edge to edge on a dark page">
+      <div class="phones" id="shot-phones" hidden>
+        <img src="assets/shots/phone-wall.webp" width="640" height="1428" loading="lazy" alt="The Android app's wall of pictures">
+        <img src="assets/shots/phone-icons.webp" width="640" height="1428" loading="lazy" alt="The Android app's page of icons">
+        <img src="assets/shots/phone-lock.webp" width="640" height="1428" loading="lazy" alt="The Android app previewing a wallpaper behind the lock screen's clock">
+      </div>
+    </div>
+    <p class="caption">A demo gallery with made-up pictures.</p>
+  </div>
+</section>
+
+<!-- How ------------------------------------------------------------------>
+<section class="room blue" id="how" aria-label="How it works">
+  <div class="in">
+    <p class="kicker">How it works</p>
+    <h2>One nail holds the whole thing up.</h2>
+    <p class="lede">That's your server: any Linux machine with Docker, even the old laptop in the cupboard.</p>
+    <div class="line">
+      <svg viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path id="wire" d="M0 10 C 110 70, 220 70, 333 20 S 560 70, 667 20 S 890 70, 1000 10"/><path class="run" d="M0 10 C 110 70, 220 70, 333 20 S 560 70, 667 20 S 890 70, 1000 10"/></svg>
+      <div class="node"><span class="frame"><img src="assets/pics/print-no-5.webp" alt="" width="480" height="640" loading="lazy"></span><h3>Your pictures</h3><p>Dropped in the browser, shared from your phone, or added by an agent.</p></div>
+      <div class="node mid"><span class="frame"><img src="assets/icon.svg" alt="" width="256" height="256" loading="lazy"></span><h3>Your server</h3><p>Works out kind and colours, keeps the original, and remembers where it hangs.</p></div>
+      <div class="node"><span class="frame"><img src="assets/shots/phone-wall.webp" alt="" width="640" height="1428" loading="lazy"></span><h3>Every screen you own</h3><p>The web app anywhere, and a native app on Android.</p></div>
+    </div>
+    <div class="facts">
+      <div><h3>Nothing phones home.</h3><p>No telemetry and no outside requests. The pictures sit on a disk you can touch.</p></div>
+      <div><h3>Members only.</h3><p>Accounts with scrypt-hashed passwords. It speaks plain HTTP, so keep it on Tailscale or WireGuard.</p></div>
+      <div><h3>The original stays the original.</h3><p>Files are kept byte for byte. Previews are made on the side.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Install -------------------------------------------------------------->
+<section class="room ink" id="install" aria-label="Install">
+  <div class="in">
+    <p class="kicker">Install</p>
+    <h2>Three steps, and only one of them takes a minute.</h2>
+    <p class="lede">You need a Linux machine with Docker and Compose v2.</p>
+    <ol class="steps">
+      <li><h3>Get the code</h3><div class="code"><pre><code>git clone https://github.com/OpenVibes/icon-gallery
+cd icon-gallery/server</code></pre><button class="copy" type="button">Copy</button></div></li>
+      <li><h3>Build and start it</h3><div class="code"><pre><code>docker compose up -d --build</code></pre><button class="copy" type="button">Copy</button></div></li>
+      <li><h3>Hang your first picture</h3><p>Open <code>http://&lt;server&gt;:8870</code> and make an account. The first one owns the gallery, and the door closes behind you.</p></li>
+    </ol>
+    <div class="extras">
+      <div><h3>On Android</h3><p>Android 10 or later. There's no ready-made APK yet, so you build it on a Mac and sign it with your own key. <a href="https://github.com/OpenVibes/icon-gallery#android-app">How to build it</a></p></div>
+      <div><h3>For your agents</h3><p>Make a key under Account and the page gives you the command for Claude Code, ready to copy. <a href="https://github.com/OpenVibes/icon-gallery#let-an-agent-look-through-it">What they can do</a></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Last picture --------------------------------------------------------->
+<section class="room red last" aria-label="Get started">
+  <div class="hung still"><svg class="cord" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M12 20 50 1 88 20"/></svg><i class="nail"></i>
+    <div class="frame"><h2>This one's still empty.</h2><div class="ctas"><a class="btn primary" href="#install">Hang something</a><a class="btn" href="https://github.com/OpenVibes/icon-gallery">Star it on GitHub</a></div></div></div>
+</section>
+</main>
+
+<footer>
+  <a class="logo" href="#main"><img src="assets/icon.svg" alt="" width="26" height="26">Icon Gallery</a>
+  <p>MIT licensed. Part of <a href="https://github.com/OpenVibes">OpenVibes</a>. Not affiliated with the makers of the devices and tools named here.</p>
+  <a href="https://github.com/OpenVibes/icon-gallery">GitHub</a>
+</footer>
+</body>
+</html>

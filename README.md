@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://openvibes.github.io/icon-gallery/"><b>Website</b></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#android-app">Android app</a> ·
   <a href="#let-an-agent-look-through-it">For agents</a> ·
