@@ -149,3 +149,21 @@ $$(".copy").forEach((b) => b.addEventListener("click", async () => {
   try { await navigator.clipboard.writeText(text); } catch { const t = document.createElement("textarea"); t.value = text; t.style.cssText = "position:fixed;opacity:0"; document.body.append(t); t.select(); ok = document.execCommand("copy"); t.remove(); }
   b.textContent = ok ? "Copied" : "Select and copy"; setTimeout(() => { b.textContent = "Copy"; }, 1600);
 }));
+
+/* ---- launch film reveal & player ---- */
+(() => {
+  const hang = $("#film-hang"), box = $("#film-box"), vid = $("#film-vid"), play = $("#film-play"), err = $("#film-err");
+  if (!hang || !box || !vid || !play) return;
+  if (reduce) hang.classList.add("seen");
+  else new IntersectionObserver(([e], o) => { if (e.isIntersecting) { hang.classList.add("seen"); o.disconnect(); } }, { threshold: .12 }).observe(hang);
+  const fail = () => { box.classList.remove("playing"); if (err) err.hidden = false; };
+  play.addEventListener("click", () => {
+    if (err) err.hidden = true;
+    const p = vid.play();
+    if (p && p.catch) p.catch(fail);
+  });
+  vid.addEventListener("play", () => box.classList.add("playing"));
+  vid.addEventListener("ended", () => box.classList.remove("playing"));
+  vid.addEventListener("error", fail);
+  $("source", vid)?.addEventListener("error", fail);
+})();

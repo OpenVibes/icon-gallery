@@ -18,6 +18,8 @@
   <a href="#security">Security</a>
 </p>
 
+<p align="center"><a href="https://github.com/OpenVibes/icon-gallery/releases/latest/download/IconGallery_demo.mp4">Watch the 62-second launch film (MP4)</a></p>
+
 <p align="center">
   <img src="docs/images/wall.jpg" alt="The gallery's wall: landscapes, app icons and empty frames hung edge to edge on a dark page">
 </p>
