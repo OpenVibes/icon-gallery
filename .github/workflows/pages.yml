@@ -1,6 +1,6 @@
 name: Deploy site
 
-# Publishes site/ to GitHub Pages (https://openvibes.github.io/icon-gallery/).
+# Publishes site/ to GitHub Pages (https://icon-gallery.servewell.site/).
 on:
   push:
     branches: [main]
